@@ -8,7 +8,7 @@ I'm a senior product manager. I'm not learning to code for its own sake. I'm lea
 
 - **Hold myself accountable to shipped work.** Each session should leave something concrete behind: a repo, a tool, a decision.
 - **Make the learning transferable.** Capturing what worked and what didn't turns a session into something another PM, or future me, can reuse.
-- **Show the process, not just the output.** The portfolio of finished tools lives in [hello-claude](https://github.com/Taresa/hello-claude). This log documents how they got built.
+- **Show the process, not just the output.** The latest build is [Save the Noms](https://github.com/Taresa/save-the-noms). This log documents how they got built.
 
 ## The program
 
@@ -43,6 +43,8 @@ Entries are written close to the session while the details are fresh, and they s
 | [03](entries/session-03.md) | 2026-11-21 | Personal website v0 built and launched at taresa.github.io |
 | [04](entries/session-04.md) | 2026-11-22 | GitHub profile README, bio and pinned repos |
 | [05](entries/session-05.md) | 2026-11-22 | Website code walkthrough, Experience toggles, glossary started |
+| [06](entries/session-06.md) | 2026-12-18 to 12-20 | Save the Noms: food rescue demo with three AI features |
+| [07](entries/session-07.md) | 2026-12-20 | Portfolio site redesign |
 
 ## Glossary
 
@@ -50,4 +52,4 @@ Plain-English definitions of the technical terms I've met, and where I met them,
 
 ## Related
 
-- [hello-claude](https://github.com/Taresa/hello-claude): the build portfolio
+- [Save the Noms](https://github.com/Taresa/save-the-noms): food rescue demo
