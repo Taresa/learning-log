@@ -45,6 +45,7 @@ Entries are written close to the session while the details are fresh, and they s
 | [05](entries/session-05.md) | 2026-11-22 | Website code walkthrough, Experience toggles, glossary started |
 | [06](entries/session-06.md) | 2026-12-18 to 12-20 | Save the Noms: food rescue demo with three AI features |
 | [07](entries/session-07.md) | 2026-12-20 | Portfolio site redesign |
+| [08](entries/session-08.md) | 2026-12-21 | Portfolio photo cleanup and Mountaineers added |
 
 ## Glossary
 
