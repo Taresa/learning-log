@@ -9,11 +9,10 @@
 
 ## What I learned
 
-- An editing model can run on my own computer. The photo was never uploaded anywhere.
-- The wall behind me is rebuilt from the bricks higher up in the photo. It's a stand-in, not the real wall, and the first version looked copied until I varied the bricks.
-- I looked at each version and sent it back with specific fixes: the ornament, then the repeating bricks. I got to a good result in three rounds.
-- Checking the live site after publishing caught nothing this time, and that's the point of doing it.
+- An image-editing model can run on my own computer, so the photo never left it.
+- The wall behind me is rebuilt from bricks higher up in the photo. It isn't the real wall, and the first version looked copied until I varied the bricks.
+- Two rounds of specific notes got the photo right: remove the ornament, then vary the bricks by my neck and shoulder.
 
 ## What I'd do differently
 
-- Ask for a before-and-after of the photo at the start, so I'm comparing the same crop each round.
+- Ask for a before-and-after at the start, so I compare the same crop each round.
